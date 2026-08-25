@@ -123,4 +123,6 @@ async def handle_unexpected_exceptions(incoming_request: Request, error: Excepti
 # Direct execution entry point
 if __name__ == "__main__":
     import uvicorn
+import utils.transport
+import utils.session
     uvicorn.run(application, host="127.0.0.1", port=8000, reload=False)
